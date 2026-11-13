@@ -24,7 +24,7 @@ Source
   `source` parameter in V5 (`data_source` in the legacy COVIDcast endpoint).
 
 Signal (indicator)
-: One quantity computed from a source and tracked over time, such as
+: One quantity reported by or derived from a source and tracked over time, such as
   `confirmed_admissions_covid_ew`. Selected with the `signal` parameter.
 
 Geographic type and value
