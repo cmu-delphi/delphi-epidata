@@ -137,8 +137,8 @@ The parameters available for each source are documented in each linked source-sp
 
 # Data retirement
 
-This API no longer produces or serves data with a time value after **2026-09-22**; it is being
-retired in favor of cast-api / epidata-etl. See the [Epidata V5 API](v5.md) and the
+This API no longer produces or serves data with a time value after **2026-09-22**; it has been
+retired in favor of the Epidata V5 API. See the [Epidata V5 API](v5.md) and the
 [Migration Guide](v5_migration.md) for where to get data past that date. Every response carries `Deprecation`, `Sunset`, and
 `Link: <https://cmu-delphi.github.io/delphi-epidata/api/v5.html>; rel="successor-version"` headers,
 plus an `X-Delphi-Epidata-Retirement` header explaining the change.

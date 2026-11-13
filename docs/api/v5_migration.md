@@ -6,7 +6,7 @@ nav_order: 4
 
 # Migrating from V3/V4 to V5
 
-The legacy Epidata APIs, including the [COVIDcast V4 endpoint](covidcast.md) and [V3 other endpoints](README.md), are transitioning to the [V5 API](v5.md). This transition is occurring source by source. All V3 and V4 sources will continue to operate until the migration is complete (tentatively scheduled for October 2026), and endpoints that are no longer updated will remain accessible on V3/V4. For new integrations, start directly on V5 and fall back to legacy endpoints only for sources that are not yet supported.
+The legacy Epidata APIs, the [COVIDcast endpoint (V4)](covidcast.md) and the [other endpoints (V3)](README.md), have been retired in favor of the [Epidata V5 API](v5.md); see [Data retirement](README.md#data-retirement). Historical queries to the legacy endpoints still work. For new integrations, start directly on V5, and use the legacy endpoints only for historical data or for sources that have not moved to V5.
 
 ## Endpoint mapping
 

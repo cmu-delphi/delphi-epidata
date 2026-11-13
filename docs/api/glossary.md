@@ -29,8 +29,8 @@ Signal (indicator)
 
 Geographic type and value
 : The geographic resolution (`geo_type`, such as `state` or `county`) and a
-  specific location at that resolution (`geo_value`, such as `pa`). See
-  [Geographic Codes](geographic_codes.md).
+  specific location at that resolution (`geo_value`, such as `pa`). The
+  [metadata endpoints](v5_meta.md) list what is available for each source.
 
 Reference time
 : The date or period that a value describes (`reference_time` in V5;
@@ -43,7 +43,7 @@ Report time
 
 Lag
 : The time between a value's reference time and its report time. V5 does not
-  return it; compute it as `report_time - reference_time`.
+  return it; compute it in days as `report_time - reference_time`.
 
 Revision (backfill)
 : A change to a value for a past reference time, published in a later report.
@@ -97,4 +97,5 @@ Population rate
 Hospital admissions
 : An incidence measure: the number of people admitted to hospital with a
   condition during a period. "Hospitalizations" is ambiguous (it can mean
-  admissions or occupied beds) and is best avoided.
+  admissions or occupied beds), though it usually means admissions; check each
+  source's page for its definition.
