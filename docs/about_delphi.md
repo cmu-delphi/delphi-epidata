@@ -15,8 +15,8 @@ Please read our <a href="https://delphi.cmu.edu/blog" target="_blank">blog</a> f
 
 ## History of the Epidata API
 
-The Epidata API was initially motivated by early work on digital surveillance in
-the early 2010s, which used sources such as Google Flu Trends, Twitter, and Wikipedia to derive
-signals for tracking influenza activity. It has since benefited from
-contributions from people outside Delphi, including Pedrito Maynard-Zhang, who
-helped with the API documentation.
+The Epidata API was initially motivated by work on digital surveillance in the
+early 2010s, which used sources such as Google Flu Trends, Twitter, and
+Wikipedia to derive signals for tracking influenza activity. It has since
+benefited from contributions from people outside Delphi, including Pedrito
+Maynard-Zhang, who helped with the API documentation.

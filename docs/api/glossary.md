@@ -29,13 +29,14 @@ Signal (indicator)
 
 Geographic type and value
 : The geographic resolution (`geo_type`, such as `state` or `county`) and a
-  specific location at that resolution (`geo_value`, such as `pa`). The
-  [metadata endpoints](v5_meta.md) list what is available for each source.
+  specific location at that resolution (`geo_value`, such as `pa`). Both are V5
+  query parameters. The [metadata endpoints](v5_meta.md) list what is available for each source.
 
 Reference time
 : The date or period that a value describes (`reference_time` in V5;
-  `time_value` or `epiweek` in the legacy API). Weekly data is labeled by a
-  single date; each source's page says which.
+  `time_value` or `epiweek` in the legacy API). In V5, weekly data is labeled by
+  a single date, usually the Saturday that ends the week; each source's page
+  says which.
 
 Report time
 : When a value was published or received (`report_time` in V5; `issue` in the
@@ -43,7 +44,8 @@ Report time
 
 Lag
 : The time between a value's reference time and its report time. V5 does not
-  return it; compute it in days as `report_time - reference_time`.
+  return it; compute it as the number of days from `reference_time` to the date
+  of `report_time` (which V5 returns as a timestamp).
 
 Revision (backfill)
 : A change to a value for a past reference time, published in a later report.
@@ -51,11 +53,11 @@ Revision (backfill)
 
 Snapshot
 : The data as it was known at a given report time (V5 `/snapshot/`, or `as_of`
-  in the legacy API).
+  in the legacy COVIDcast endpoint).
 
 Archive
 : The full revision history of a signal (V5 `/archive/`, or `issues` in the
-  legacy API).
+  legacy COVIDcast endpoint).
 
 Epiweek
 : A week as defined by the U.S. CDC (MMWR week), running Sunday through
