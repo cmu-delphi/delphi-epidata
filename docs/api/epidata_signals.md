@@ -1,6 +1,6 @@
 ---
 title: Data Sources and Signals
-parent: Other Endpoints (V3)
+parent: "Legacy: Other Endpoints (V3)"
 nav_order: 2
 has_children: true
 

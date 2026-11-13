@@ -1,7 +1,7 @@
 ---
 title: Paused Sources (Other)
 parent: Data Sources and Signals
-grand_parent: Other Endpoints (V3)
+grand_parent: "Legacy: Other Endpoints (V3)"
 nav_order: 99
 has_children: true
 ---

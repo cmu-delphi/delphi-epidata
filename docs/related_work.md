@@ -1,6 +1,6 @@
 ---
 title: Motivating Works
-parent: Epidata API Intro
+parent: Introduction
 nav_order: 4
 ---
 

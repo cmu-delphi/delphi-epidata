@@ -1,6 +1,6 @@
 ---
 title: Manually Constructing API Queries
-parent: COVIDcast V4 Main endpoint
+parent: "Legacy: COVIDcast (V4)"
 nav_order: 4
 ---
 # Manually Constructing API Queries

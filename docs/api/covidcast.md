@@ -1,12 +1,12 @@
 ---
-title: COVIDcast V4 Main endpoint
+title: "Legacy: COVIDcast (V4)"
 has_children: true
-nav_order: 3
+nav_order: 4
 ---
 
-# COVIDcast V4 Main endpoint
+# Legacy COVIDcast Endpoint (V4)
 
-> **This endpoint (`/epidata/covidcast/`) is part of the legacy V4 API, which is being phased out.** The legacy V4 API includes this endpoint. See the [V4 to V5 Migration Guide](v5_migration.md) for guidance on migrating your queries to the [Delphi V5 API](v5.md).
+> **This endpoint (`/epidata/covidcast/`) is part of the legacy V4 API, which has been retired in favor of V5.** See the [Migration Guide](v5_migration.md) for guidance on migrating your queries to the [Epidata V5 API](v5.md).
 {: .warning }
 
 > **No data with a time value after 2026-09-22 is served here.** Queries whose `time_values`,

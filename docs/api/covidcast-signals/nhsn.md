@@ -1,11 +1,11 @@
 ---
 title: NHSN Respiratory Hospitalizations
 parent: Data Sources and Signals
-grand_parent: COVIDcast V4 Main endpoint
+grand_parent: "Legacy: COVIDcast (V4)"
 nav_order: 1
 ---
 
-> **Heads up:** This COVIDcast source is part of the legacy V4 API, which is being phased out. An actively maintained equivalent is available in V5 under the source `nhsn`. See the [V4 to V5 Migration Guide](../v5_migration.md) for full details.
+> **Heads up:** This COVIDcast source is part of the legacy V4 API, which has been retired in favor of V5. An actively maintained equivalent is available in V5 under the source `nhsn`. See the [Migration Guide](../v5_migration.md) for full details.
 {: .warning }
 
 # National Healthcare Safety Network Respiratory Hospitalizations

@@ -1,12 +1,12 @@
 ---
 title: Data Sources and Signals
-parent: COVIDcast V4 Main endpoint
+parent: "Legacy: COVIDcast (V4)"
 nav_order: 3
 has_children: true
 
 ---
 
-> **Heads up:** The legacy v4 Epidata API is being phased out. See the [V4 to V5 Migration Guide](v5_migration.md) and the [V5 Sources](v5_signals.md#v5-sources) table for full details.
+> **Heads up:** The legacy V4 API has been retired in favor of V5. See the [Migration Guide](v5_migration.md) and the [V5 Sources](v5_signals.md#v5-sources) table for full details.
 {: .warning }
 
 # Delphi's COVID-19 Data Sources and Signals

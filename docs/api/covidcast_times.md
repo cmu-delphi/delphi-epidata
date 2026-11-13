@@ -1,6 +1,6 @@
 ---
 title: Date Coding and Revisions
-parent: COVIDcast V4 Main endpoint
+parent: "Legacy: COVIDcast (V4)"
 nav_order: 91
 ---
 

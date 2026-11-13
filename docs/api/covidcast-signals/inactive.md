@@ -1,7 +1,7 @@
 ---
 title: Paused Sources
 parent: Data Sources and Signals
-grand_parent: COVIDcast V4 Main endpoint
+grand_parent: "Legacy: COVIDcast (V4)"
 nav_order: 99
 has_children: true
 ---

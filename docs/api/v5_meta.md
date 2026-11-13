@@ -1,10 +1,10 @@
 ---
-title: V5 Metadata Discovery Endpoints
-parent: Delphi V5 API
-nav_order: 2
+title: Metadata Endpoints
+parent: Epidata V5 API
+nav_order: 3
 ---
 
-# V5 Metadata Discovery Endpoints
+# V5 Metadata Endpoints
 
 The V5 API provides metadata endpoints under `https://delphi.cmu.edu/epidata/v5/metadata/` to explore available sources, signals, geographies, schemas, and date ranges.
 

@@ -1,6 +1,6 @@
 ---
 title: Date Formats
-parent: Other Endpoints (V3)
+parent: "Legacy: Other Endpoints (V3)"
 nav_order: 901
 ---
 

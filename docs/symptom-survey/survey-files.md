@@ -1,6 +1,6 @@
 ---
 title: Response Files
-parent: <i>paused</i> COVID-19 Trends and Impact Survey
+parent: "Inactive: CTIS"
 nav_order: 3
 nav_exclude: true
 ---

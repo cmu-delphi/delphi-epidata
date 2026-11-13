@@ -1,18 +1,18 @@
 ---
-title: Other Endpoints (V3)
+title: "Legacy: Other Endpoints (V3)"
 has_children: true
-nav_order: 4
+nav_order: 5
 ---
 
-# Other Endpoints (V3)
+# Other Legacy Endpoints (V3)
 
-> **Active endpoints are part of the legacy V3 API, which is being phased out.** See the [V4 to V5 Migration Guide](v5_migration.md) for details on the Delphi V5 transition.
+> **These endpoints are part of the legacy V3 API, which has been retired in favor of V5.** See the [Migration Guide](v5_migration.md) for details on the Delphi V5 transition.
 {: .warning }
 
 This is the home of [Delphi](https://delphi.cmu.edu/)'s epidemiological data
 API for tracking infectious diseases such as influenza, dengue,
 and norovirus. Note that additional data, including most COVID-19 signals, is
-available in the [COVIDcast V4 Main endpoint](covidcast.md).
+available in the [legacy COVIDcast endpoint (V4)](covidcast.md).
 
 ## Table of Contents
 {: .no_toc .text-delta}
@@ -32,18 +32,7 @@ If you are interested in contributing:
 
 ## Citing
 
-We hope that this API is useful to others outside of our group, especially for
-epidemiological and other scientific research. If you use this API and would
-like to cite it, we would gratefully recommend the following copy:
-
-> David C. Farrow,
-> Logan C. Brooks,
-> Aaron Rumack,
-> Ryan J. Tibshirani,
-> Roni Rosenfeld
-> (2015).
-> _Delphi Epidata API_.
-> <https://github.com/cmu-delphi/delphi-epidata>
+See [Citing and licensing](../index.md#citing-and-licensing) on the Introduction page.
 
 ## Data Licensing
 
@@ -149,8 +138,8 @@ The parameters available for each source are documented in each linked source-sp
 # Data retirement
 
 This API no longer produces or serves data with a time value after **2026-09-22**; it is being
-retired in favor of cast-api / epidata-etl. See the [Delphi V5 API](v5.md) and the
-[V4 to V5 Migration Guide](v5_migration.md) for where to get data past that date. Every response carries `Deprecation`, `Sunset`, and
+retired in favor of cast-api / epidata-etl. See the [Epidata V5 API](v5.md) and the
+[Migration Guide](v5_migration.md) for where to get data past that date. Every response carries `Deprecation`, `Sunset`, and
 `Link: <https://cmu-delphi.github.io/delphi-epidata/api/v5.html>; rel="successor-version"` headers,
 plus an `X-Delphi-Epidata-Retirement` header explaining the change.
 
@@ -228,6 +217,3 @@ exists up to the cutoff.
 
 To access our Epidata API, visit our [Epidata API Client Libraries](client_libraries.md). For anyone looking for COVIDCast data in particular, please visit our purpose-built [COVIDCast Libraries](covidcast_clients.md) instead.
 
-# Related Work
-
-Please visit our [related works](../related_work.md) page for more information.
