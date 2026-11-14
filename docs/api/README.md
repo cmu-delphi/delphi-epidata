@@ -6,7 +6,7 @@ nav_order: 5
 
 # Other Legacy Endpoints (V3)
 
-> **These endpoints are part of the legacy V3 API, which has been retired in favor of V5.** See the [Migration Guide](v5_migration.md) for details on the Delphi V5 transition.
+> **These endpoints are part of the legacy V3 API, which has been retired in favor of V5.** See the [Migration Guide](v5_migration.md) for details on the move to V5.
 {: .warning }
 
 This is the home of [Delphi](https://delphi.cmu.edu/)'s epidemiological data
