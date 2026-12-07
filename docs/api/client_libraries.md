@@ -493,7 +493,7 @@ cat(paste(res$result, res$message, length(res$epidata), "\n"))
   <div class="tab-content" data-tab="js" markdown="1">
 
 The minimalist JavaScript client does not currently support API keys.
-If you need API key support in JavaScript, contact delphi-support+privacy@andrew.cmu.edu.
+If you need API key support in JavaScript, contact us at https://delphi.cmu.edu/contact/.
 
 ```html
 <script src="delphi_epidata.js"></script>
