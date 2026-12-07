@@ -21,9 +21,9 @@ from .admin.models import User
 ERROR_MSG_RATE_LIMIT = "Rate limit exceeded for anonymous queries. To remove this limit, register a free API key at {}".format(API_KEY_REGISTRATION_FORM_LINK_LOCAL)
 ERROR_MSG_MULTIPLES = "Requested too many multiples for anonymous queries. To remove this limit, register a free API key at {}".format(API_KEY_REGISTRATION_FORM_LINK_LOCAL)
 ERROR_MSG_INVALID_KEY = (
-    "API key does not exist. Register a new key at {} or contact delphi-support+privacy@andrew.cmu.edu to troubleshoot".format(API_KEY_REGISTRATION_FORM_LINK_LOCAL)
+    "API key does not exist. Register a new key at {} or contact us at https://delphi.cmu.edu/contact/ to troubleshoot".format(API_KEY_REGISTRATION_FORM_LINK_LOCAL)
 )
-ERROR_MSG_INVALID_ROLE = "Provided API key does not have access to this endpoint. Please contact delphi-support+privacy@andrew.cmu.edu."
+ERROR_MSG_INVALID_ROLE = "Provided API key does not have access to this endpoint. Please contact us at https://delphi.cmu.edu/contact/."
 
 
 def resolve_auth_token() -> Optional[str]:
