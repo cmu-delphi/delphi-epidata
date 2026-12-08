@@ -48,7 +48,7 @@ this mapping to resolve cases of excessive or abnormal usage. We automatically
 disassociate an email address from its API key when the API key has not been
 used for six months, or upon user request. You can request that your
 email address be removed from our records by filling out a
-[deletion request](https://api.delphi.cmu.edu/epidata/admin/removal_request).
+[deletion request](https://delphi.cmu.edu/contact/).
 
 For more information, see
 [Carnegie Mellon’s privacy notice](https://www.cmu.edu/legal/privacy-notice.html).
