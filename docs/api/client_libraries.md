@@ -56,7 +56,7 @@ pip install "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
 
 The Delphi API requires a (free) API key for full functionality. While most endpoints are available without one, there are [limits on API usage for anonymous users](/api_keys.md), including a rate limit.
 
-To generate your key, [register for a pseudo-anonymous account](https://api.delphi.cmu.edu/epidata/admin/registration_form).
+To generate your key, [register for a pseudo-anonymous account](https://delphi.cmu.edu/contact/).
 
   * **R:** See the `save_api_key()` function documentation for details on how to set up `epidatr` to use your API key.
   * **Python:** The `epidatpy` client will automatically look for this key in the environment variable `DELPHI_EPIDATA_KEY`. We recommend storing your key in a `.env` file, using `python-dotenv` to load it into your environment, and adding `.env` to your `.gitignore` file.
