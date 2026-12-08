@@ -13,9 +13,10 @@ SMTP_PORT = 25
 EMAIL_SUBJECT = "Your API Key was deleted."
 EMAIL_FROM = "noreply@andrew.cmu.edu"
 ALERT_EMAIL_MESSAGE = f"""Hi! \n Your API Key is going to be removed due to inactivity.
-To renew it, pelase use it within one month from now."""
+To renew it, please use it within one month from now."""
 DELETED_EMAIL_MESSAGE = f"""Hi! \n Your API Key was removed due to inactivity.
-To get new one, please use registration form ({API_KEY_REGISTRATION_FORM_LINK_LOCAL}) or contact us."""
+To request a new API Key, please visit:
+https://delphi.cmu.edu/contact/"""
 
 
 def get_old_keys(cur):
