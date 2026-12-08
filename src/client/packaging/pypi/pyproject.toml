@@ -24,7 +24,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 authors = [{ name = "David Farrow", email = "dfarrow0@gmail.com" }]
 maintainers = [
-    { name = "Delphi Support", email = "delphi-support+pypi@andrew.cmu.edu" },
+    { name = "Delphi Group" },
 ]
 # For a list of valid classifiers, see https://pypi.org/classifiers/
 classifiers = [
@@ -42,3 +42,4 @@ dependencies = ["aiohttp", "requests>=2.7.0", "tenacity"]
 [project.urls]
 "Homepage" = "https://github.com/cmu-delphi/delphi-epidata"
 "Changelog" = "https://github.com/cmu-delphi/delphi-epidata/blob/main/src/client/packaging/pypi/CHANGELOG.md"
+"Contact Us" = "https://delphi.cmu.edu/contact/"
