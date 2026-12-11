@@ -11,7 +11,7 @@ nav_order: 13
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `nrevss` |
-| **Data Source** | [CDC National Respiratory and Enteric Virus Surveillance System (NREVSS)](https://data.cdc.gov/Laboratory-Surveillance/Percent-positivity-of-respiratory-viruses-by-nucle/rgnm-fkqb/about_data) |
+| **Original Data Provider** | [CDC National Respiratory and Enteric Virus Surveillance System (NREVSS)](https://data.cdc.gov/Laboratory-Surveillance/Percent-positivity-of-respiratory-viruses-by-nucle/rgnm-fkqb/about_data) |
 | **Geographic Levels** | `state`, `hhs`, `census_division`, `census_region`, `nation` |
 | **Temporal Granularity** | Weekly, week ending Saturday |
 | **Reporting Cadence** | Weekly |

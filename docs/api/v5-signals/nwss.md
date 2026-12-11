@@ -11,7 +11,7 @@ nav_order: 4
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `nwss` |
-| **Data Source** | [National Wastewater Surveillance System (NWSS)](https://www.cdc.gov/nwss/index.html) |
+| **Original Data Provider** | [National Wastewater Surveillance System (NWSS)](https://www.cdc.gov/nwss/index.html) |
 | **Geographic Levels** | `sewershed` |
 | **Temporal Granularity** | Weekly |
 | **Reporting Cadence** | Weekly (typically updated on Fridays) |

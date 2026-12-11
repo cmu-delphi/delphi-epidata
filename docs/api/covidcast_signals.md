@@ -6,13 +6,12 @@ has_children: true
 
 ---
 
-> **Heads up:** The legacy v4 Epidata API is being phased out. See the [V4 to V5 Migration Guide](v5_migration.md) and the [V5 Sources](v5_signals.md#v5-sources) table for full details.
+> **Heads up:** The legacy v4 Epidata API is being phased out. See the [Migration to V5 Guide](v5_migration.md) and the [V5 Sources](v5_signals.md#v5-sources) table for full details.
 {: .warning }
 
 # Delphi's COVID-19 Data Sources and Signals
 
-Delphi's COVID-19 Surveillance Streams data includes the following data sources.
-Data from most of these sources is typically updated daily. You can use the
+Delphi's COVID-19 Surveillance Streams data includes the following API sources. In the Epidata API, a source (`data_source`) is Delphi's standardized dataset identifier, which is distinct from the original data provider that supplies the underlying data. One provider can supply data for multiple API sources. Data from most of these sources is typically updated daily. You can use the
 [`covidcast_meta`](covidcast_meta.md) endpoint to get summary information
 about the ranges of the different attributes for the different data sources.
 
@@ -45,6 +44,8 @@ dashboard](https://delphi.cmu.edu/covidcast/):
 | Late Indicators | Deaths | [`jhu-csse`](covidcast-signals/jhu-csse.md) | `deaths_7dav_incidence_prop` |
 
 ## All Available Sources and Signals
+
+To find the corresponding V5 source for any migrated V4 source, see the [V5 Sources](v5_signals.md#v5-sources) table.
 
 Beyond the signals available on the COVIDcast dashboard, numerous other signals are
 available through our [data export tool](https://delphi.cmu.edu/covidcast/export/) or directly through the API:

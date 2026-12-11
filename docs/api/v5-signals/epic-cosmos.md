@@ -10,7 +10,7 @@ grand_parent: Delphi V5 API
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `pophive` |
-| **Data Source** | [Epic Cosmos](https://cosmos.epic.com/) via [PopHIVE](https://github.com/PopHIVE/Ingest) |
+| **Original Data Provider** | [Epic Cosmos](https://cosmos.epic.com/) via [PopHIVE](https://github.com/PopHIVE/Ingest) |
 | **Geographic Levels** | `nation`, `state`, `hhs` |
 | **Temporal Granularity** | Weekly, week ending Saturday |
 | **Reporting Cadence** | Irregular (biweekly to monthly updates) |

@@ -6,7 +6,7 @@ nav_order: 1
 
 # The Epidata API
 
-> **The legacy V4 API (including the COVIDcast endpoint and other `/epidata/` endpoint) is being phased out.** We recommend using the [Delphi V5 API](api/v5.md) for active and new projects. See the [V4 to V5 Migration Guide](api/v5_migration.md) for guidance on migrating existing queries.
+> **The legacy V3 and V4 APIs are being phased out.** We recommend using the [Delphi V5 API](api/v5.md) for active and new projects. See the [Migration to V5 Guide](api/v5_migration.md) for guidance on migrating existing queries.
 {: .warning }
 
 Delphi's Epidata API provides real-time access to epidemiological surveillance data
@@ -15,7 +15,17 @@ It is built and maintained by the Carnegie Mellon University [Delphi research
 group](https://delphi.cmu.edu/). The Epidata API includes:
 
 * The [Delphi V5 API](api/v5.md), serving real-time, high-resolution signals for public health surveillance.
-* The legacy V4 API, comprising the [COVIDcast V4 Main endpoint](api/covidcast.md) and [other historical disease endpoints](api/README.md) (e.g., FluView, Dengue).
+* The legacy [COVIDcast V4 Main endpoint](api/covidcast.md) and [V3 Other Endpoints](api/README.md) (such as FluView and Dengue).
+
+## API Versions (V3, V4, and V5)
+
+The Epidata API spans three versions with different endpoint structures and response schemas:
+
+| Version | Structure | Schema |
+| :--- | :--- | :--- |
+| V3 | [Source-specific endpoints](api/README.md), such as `fluview` and `flusurv` | Each endpoint uses its own URL path, parameters, and response columns |
+| V4 | Single [`covidcast` endpoint](api/covidcast.md) (`/epidata/covidcast/`) | Unified `epidata` schema with `source`, `signal`, `time_value`, `value`, `stderr`, and `sample_size` |
+| V5 | Operation-based [`/epidata/v5/`](api/v5.md) endpoints (`/snapshot/`, `/archive/`, `/aux_data/`, `/metadata/`) | Streamlined schema with `reference_time`, `report_time`, and `ci_lower`/`ci_upper` where provided |
 
 A [full-featured R client](api/client_libraries.md) is available for quick access to all data. While we continue developing a full-featured Python client, the [legacy Python client](api/client_libraries.md#python) remains available. The COVIDcast V4 Main endpoint can also be accessed with a [dedicated COVIDcast client](api/covidcast_clients.md).
 
