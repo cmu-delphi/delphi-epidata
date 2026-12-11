@@ -5,7 +5,7 @@ grand_parent: COVIDcast V4 Main endpoint
 nav_order: 1
 ---
 
-> **Heads up:** This COVIDcast source is part of the legacy V4 API, which is being phased out. An actively maintained equivalent is available in V5 under the source `claims_outpatient`. See the [V4 to V5 Migration Guide](../v5_migration.md) for full details.
+> **Heads up:** This COVIDcast source is part of the legacy V4 API, which is being phased out. An actively maintained equivalent is available in V5 under the source `claims_outpatient`. See the [Migration to V5 Guide](../v5_migration.md) for full details.
 {: .warning }
 
 # Doctor Visits

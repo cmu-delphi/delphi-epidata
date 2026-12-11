@@ -11,7 +11,7 @@ nav_order: 8
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `nchs_mortality` |
-| **Data Source** | [National Center for Health Statistics (NCHS)](https://www.cdc.gov/nchs/nvss/vsrr/COVID19/index.htm) via [data.cdc.gov Socrata dataset `r8kw-7aab`](https://data.cdc.gov/National-Center-for-Health-Statistics/Provisional-COVID-19-Death-Counts-by-Week-Ending-D/r8kw-7aab/about_data) |
+| **Original Data Provider** | [National Center for Health Statistics (NCHS)](https://www.cdc.gov/nchs/nvss/vsrr/COVID19/index.htm) via [data.cdc.gov Socrata dataset `r8kw-7aab`](https://data.cdc.gov/National-Center-for-Health-Statistics/Provisional-COVID-19-Death-Counts-by-Week-Ending-D/r8kw-7aab/about_data) |
 | **Geographic Levels** | `state`, `nation` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly |

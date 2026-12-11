@@ -11,7 +11,7 @@ nav_order: 1
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `nssp` |
-| **Data Source** | [National Syndromic Surveillance Program (NSSP)](https://www.cdc.gov/nssp/php/about/index.html) via [CDC Socrata](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-S/rdmq-nq56) |
+| **Original Data Provider** | [National Syndromic Surveillance Program (NSSP)](https://www.cdc.gov/nssp/php/about/index.html) via [CDC Socrata](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-S/rdmq-nq56) |
 | **Geographic Levels** | `county`, `hsa_nci`, `hrr`, `msa`, `state`, `hhs`, `census_division`, `census_region`, `nation` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly |

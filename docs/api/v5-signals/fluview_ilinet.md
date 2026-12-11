@@ -11,7 +11,7 @@ nav_order: 10
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `fluview_ilinet` |
-| **Data Source** | [U.S. Outpatient Influenza-like Illness Surveillance Network (ILINet)](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) via CDC FluView |
+| **Original Data Provider** | [U.S. Outpatient Influenza-like Illness Surveillance Network (ILINet)](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) via CDC FluView |
 | **Geographic Levels** | `state`, `census_division`, `hhs`, `nation` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly (Fridays) |

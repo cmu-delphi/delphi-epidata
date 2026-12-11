@@ -5,7 +5,7 @@ grand_parent: COVIDcast V4 Main endpoint
 nav_order: 0
 ---
 
-> **Heads up:** The legacy v4 Epidata API is being phased out. Please use the [V5 Metadata Discovery Endpoints](v5_meta.md) instead of this endpoint. See the [V4 to V5 Migration Guide](v5_migration.md) for full details.
+> **Heads up:** The legacy v4 Epidata API is being phased out. Please use the [V5 Metadata Discovery Endpoints](v5_meta.md) instead of this endpoint. See the [Migration to V5 Guide](v5_migration.md) for full details.
 {: .warning }
 
 # COVIDcast Metadata
