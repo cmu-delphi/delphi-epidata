@@ -11,7 +11,7 @@ nav_order: 2
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `nhsn` |
-| **Data Source** | [National Healthcare Safety Network (NHSN)](https://www.cdc.gov/nhsn/index.html) via [HealthData.gov](https://healthdata.gov/) |
+| **Original Data Provider** | [National Healthcare Safety Network (NHSN)](https://www.cdc.gov/nhsn/index.html) via [HealthData.gov](https://healthdata.gov/) |
 | **Geographic Levels** | `state`, `hhs`, `census_division`, `census_region`, `nation` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly |

@@ -1,24 +1,28 @@
 ---
-title: V3/V4 to V5 Migration Guide
+title: Migration to V5 Guide
 parent: Delphi V5 API
 nav_order: 4
 ---
 
-# V3/V4 to V5 Migration Guide
+# Migration to V5 Guide
 
-The legacy Epidata APIs, including the [COVIDcast V4 endpoint](covidcast.md) and [V3 other endpoints](README.md), are transitioning to the [V5 API](v5.md). This transition is occurring source by source. All V3 and V4 sources will continue to operate until the migration is complete (tentatively scheduled for October 2026), and endpoints that are no longer updated will remain accessible on V3/V4. For new integrations, start directly on V5 and fall back to legacy endpoints only for sources that are not yet supported.
+The legacy Epidata APIs, including the [COVIDcast V4 endpoint](covidcast.md) and [V3 other endpoints](README.md), are transitioning to the [V5 API](v5.md). V3 covers source-specific endpoints with custom schemas, V4 is the unified `covidcast` endpoint, and V5 is the current `/epidata/v5/` API with a streamlined schema (see [API Versions (V3, V4, and V5)](../index.md#api-versions-v3-v4-and-v5)).
+
+This transition is occurring source by source. All V3 and V4 sources will continue to operate until the migration is complete (tentatively scheduled for October 2026), and endpoints that are no longer updated will remain accessible on V3 and V4. For new integrations, start directly on V5 and fall back to legacy endpoints only for sources that are not yet supported. To see which legacy V3 and V4 sources have moved to V5 and their V5 names, check the live-updated [V5 Sources](v5_signals.md#v5-sources) table.
 
 ## Endpoint mapping
 
-The single `covidcast` endpoint splits into several purpose-built V5 routes determined by query type. The "other endpoints" column highlights examples (`fluview`, `flusurv`, `wiki`) to illustrate differences across endpoints. Refer to each endpoint's documentation for specific behavior:
+In V3, each dataset has its own endpoint path, such as `/epidata/fluview/` or `/epidata/flusurv/`. In V4, datasets share a single `/epidata/covidcast/` endpoint and are selected with the `data_source` parameter. In V5, endpoints are organized by operation type instead, and you pass the `source` parameter to select the Epidata API dataset.
 
-| Task | V4 (`covidcast`) | V3 (Other Endpoints) | V5 Equivalent |
+The table below maps common tasks across V3, V4, and V5:
+
+| Task | V3 (Source-Specific Endpoints) | V4 (`covidcast`) | V5 (`/epidata/v5/`) |
 | :--- | :--- | :--- | :--- |
-| Fetch latest data or snapshot as of a past date | `covidcast` (default query or with `as_of`) | Endpoint-specific (`fluview` has no `as_of`) | [`/epidata/v5/snapshot/`](v5_api_queries.md#snapshot-parameters) |
-| Fetch full revision history for a signal | `covidcast` with `issues` | Supported by some (`fluview`, `flusurv` with `issues`) | [`/epidata/v5/archive/`](v5_api_queries.md#archive-parameters) |
-| Discover sources, signals, geo types, and date ranges | [`covidcast_meta`](covidcast_meta.md) | Shared [`meta`](01meta.md) for some `fluview` | [`/epidata/v5/metadata/`](v5_api_queries.md#metadata) |
-| Access source-specific auxiliary tables | None | None | [`/epidata/v5/aux_data/`](v5_api_queries.md#auxiliary-data-parameters) |
-| Filter by publication lag | `covidcast` with `lag` | Supported by some (`fluview`, `flusurv`) | None (compute `report_time - reference_time`) |
+| Fetch latest data | Per-source endpoint, such as `/epidata/fluview/` or `/epidata/flusurv/` | `/epidata/covidcast/` (omit `as_of`) | [`/epidata/v5/snapshot/`](v5_api_queries.md#snapshot-parameters) (omit `snapshot_date`) |
+| Fetch snapshot as of a past date | Not supported (use `issues` where available) | `/epidata/covidcast/` with `as_of` | [`/epidata/v5/snapshot/`](v5_api_queries.md#snapshot-parameters) with `snapshot_date` |
+| Fetch revision history | Per-source endpoint with `issues` (supported by some, such as `fluview` and `flusurv`) | `/epidata/covidcast/` with `issues` | [`/epidata/v5/archive/`](v5_api_queries.md#archive-parameters) (with optional `report_time_query`) |
+| Discover sources, signals, geo types, and date ranges | [`meta`](01meta.md), [`fluview_meta`](fluview_meta.md), or [`meta_norostat`](norostat_meta.md) (varies by endpoint) | [`/epidata/covidcast_meta/`](covidcast_meta.md) | [`/epidata/v5/metadata/`](v5_api_queries.md#metadata) |
+| Access source-specific auxiliary tables | Not supported | Not supported | [`/epidata/v5/aux_data/`](v5_api_queries.md#auxiliary-data-parameters) |
 
 ## Parameter changes
 
@@ -26,7 +30,7 @@ Most `covidcast` query parameters carry over to V5 with the same name, but some 
 
 | V4 Parameter (`covidcast`) | V3 (Other Endpoints, e.g. `fluview`) | V5 Equivalent | Notes |
 | :--- | :--- | :--- | :--- |
-| `data_source` | not exposed (identified by the endpoint URL, e.g. `/fluview/`) | `source` | Identifies the source dataset in V5 (replaces V4 `data_source` and endpoint names). |
+| `data_source` | not exposed (identified by the endpoint URL, e.g. `/fluview/`) | `source` | Identifies the Epidata API source dataset in V5 (replaces V4 `data_source` and V3 endpoint names). |
 | `signal` | none | `signal` | Identifies the specific signal name within the source. |
 | `geo_type` | not exposed (`fluview` supports only `regions`) | `geo_type` | Specifies geographic resolution (e.g., `state`, `county`). |
 | `geo_value` | `regions` for `fluview` | `geo_value` | Optional in V5. Accepts a single code or comma-separated list (e.g., `pa` or `pa,ny`). Omitting it returns all locations. |

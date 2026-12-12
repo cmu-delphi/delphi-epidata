@@ -6,7 +6,7 @@ nav_order: 4
 
 # Other Endpoints (V3)
 
-> **Active endpoints are part of the legacy V3 API, which is being phased out.** See the [V4 to V5 Migration Guide](v5_migration.md) for details on the Delphi V5 transition.
+> **Active endpoints are part of the legacy V3 API, which is being phased out.** See the [Migration to V5 Guide](v5_migration.md) for details on the Delphi V5 transition.
 {: .warning }
 
 This is the home of [Delphi](https://delphi.cmu.edu/)'s epidemiological data
@@ -91,7 +91,7 @@ The only universally required parameter is `endpoint`, which must be one of the 
 
 ## Source-Specific Parameters
 
-The parameters available for each source are documented in each linked source-specific API page.
+The parameters available for each source are documented in each linked source-specific API page. To find the corresponding V5 source for any migrated endpoint, see the [V5 Sources](v5_signals.md#v5-sources) table.
 
 <!-- TODO: check existing descriptions -->
 
@@ -150,7 +150,7 @@ The parameters available for each source are documented in each linked source-sp
 
 This API no longer produces or serves data with a time value after **2026-09-22**; it is being
 retired in favor of cast-api / epidata-etl. See the [Delphi V5 API](v5.md) and the
-[V4 to V5 Migration Guide](v5_migration.md) for where to get data past that date. Every response carries `Deprecation`, `Sunset`, and
+[Migration to V5 Guide](v5_migration.md) for where to get data past that date. Every response carries `Deprecation`, `Sunset`, and
 `Link: <https://cmu-delphi.github.io/delphi-epidata/api/v5.html>; rel="successor-version"` headers,
 plus an `X-Delphi-Epidata-Retirement` header explaining the change.
 

@@ -10,7 +10,7 @@ grand_parent: COVIDcast V4 Main endpoint
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `SOURCE-API-NAME` |
-| **Data Source** | [DATA SOURCE PROVIDER] |
+| **Original Data Provider** | [DATA SOURCE PROVIDER] |
 | **Geographic Levels** | county, hrr, msa, state (see [geography coding docs](../covidcast_geography.md)) |
 | **Temporal Granularity** | day (see [date format docs](../covidcast_times.md)) |
 | **Date of last data revision:** | Never (see [data revision docs](#changelog)) |

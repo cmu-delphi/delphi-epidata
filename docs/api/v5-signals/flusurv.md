@@ -11,7 +11,7 @@ nav_order: 9
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `flusurv` |
-| **Data Source** | [CDC FluSurv-NET](https://www.cdc.gov/fluview/overview/influenza-hospitalization-surveillance.html) via [CDC GRASP API](https://gis.cdc.gov/Flu3/) |
+| **Original Data Provider** | [CDC FluSurv-NET](https://www.cdc.gov/fluview/overview/influenza-hospitalization-surveillance.html) via [CDC GRASP API](https://gis.cdc.gov/Flu3/) |
 | **Geographic Levels** | `state`, `msa`, `nation`, `misc` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly |

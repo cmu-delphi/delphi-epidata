@@ -11,7 +11,7 @@ nav_order: 6
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `claims_outpatient` |
-| **Data Source** | De-identified medical billing claims from Delphi health system partners |
+| **Original Data Provider** | De-identified medical billing claims from Delphi health system partners |
 | **Geographic Levels** | `county`, `hrr`, `msa`, `state`, `hhs`, `census_division`, `census_region`, `nation` |
 | **Temporal Granularity** | Daily, by date of service |
 | **Reporting Cadence** | Daily |

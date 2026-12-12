@@ -7,12 +7,12 @@ has_children: true
 
 # Delphi V5 Sources and Signals
 
-> **The legacy V4 API is being phased out.** See the [V4 to V5 Migration Guide](v5_migration.md) for guidance on migrating existing queries.
+> **The legacy V3 and V4 APIs are being phased out.** See the [Migration to V5 Guide](v5_migration.md) for guidance on migrating existing queries.
 {: .warning }
 
 ## V5 Sources
 
-Sources available in V5, and the legacy equivalent each one replaces. Legacy sources may originate from the COVIDcast endpoint (V4) or classic source-specific endpoints (V3). A legacy source not listed here has not migrated and remains legacy-only. The table entries are filled real-time using [`/epidata/v5/metadata/`](v5_meta.md).
+Sources available in V5, and the legacy equivalent each one replaces. In the Epidata API, a source is Delphi's standardized dataset identifier (for example, `nssp` or `fluview_ilinet`), which is distinct from the original data provider that supplies the underlying data (such as the CDC). Legacy sources may originate from the COVIDcast endpoint (V4) or classic source-specific endpoints (V3). A legacy source not listed here has not migrated and remains legacy-only. The table entries are filled real-time using [`/epidata/v5/metadata/`](v5_meta.md).
 
 | Source | Legacy Equivalent (V4 / V3) | Geographies | Extra Key Columns |
 | :--- | :--- | :--- | :--- |

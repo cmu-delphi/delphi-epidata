@@ -33,7 +33,7 @@ The `/epidata/v5/snapshot/` endpoint requires specific geographic boundaries to 
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
-| `source` | Required | The ID of the data source (e.g., `nssp`, `nhsn`, `nwss`). |
+| `source` | Required | The Epidata API source identifier (e.g., `nssp`, `nhsn`, `nwss`). |
 | `signal` | Required | The signal name. |
 | `geo_type` | Required | The geographic resolution level (e.g., `state`, `county`). |
 | `snapshot_date` | Optional | The release date (`YYYY-MM-DD`) of the snapshot. If omitted, the latest available release is returned. |
@@ -58,7 +58,7 @@ The `/epidata/v5/archive/` endpoint streams version history. Unlike the snapshot
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
-| `source` | Required | The ID of the data source. |
+| `source` | Required | The Epidata API source identifier. |
 | `signal` | Required | The signal name. |
 | `geo_type` | Optional | The geographic resolution level. |
 | `fill_method` | Optional | Imputation method used during geographic aggregation (`source`, `ave`, or `zero`). Defaults to `source`. |
@@ -87,7 +87,7 @@ The `/epidata/v5/aux_data/` endpoint allows retrieving static or metadata record
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
-| `source` | Required | The ID of the data source (e.g., `nwss`). |
+| `source` | Required | The Epidata API source identifier (e.g., `nwss`) |
 | `filtered_keys` | Optional | Filters for key columns, formatted as comma-separated `column:value` pairs (e.g., `pcr_target:sars-cov-2`). |
 | `report_time_query` | Optional | A release date filter using comparison operators (e.g., `<2025-10-16`). |
 | `limit` | Optional | Maximum number of rows to return. Defaults to no limit. Pass `-1` to disable the limit (return all matching rows). |
@@ -120,7 +120,7 @@ Retrieves the total number of observations matching the query parameters.
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
-| `source` | Required | The ID of the data source. |
+| `source` | Required | The Epidata API source identifier. |
 | `signal` | Required | The signal name. |
 | `geo_type` | Optional | Geographic resolution level. |
 | `fill_method` | Optional | Imputation method used during geographic aggregation (`source`, `ave`, or `zero`). Defaults to `source`. |

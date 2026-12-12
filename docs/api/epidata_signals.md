@@ -8,7 +8,7 @@ has_children: true
 
 # Delphi's Epidata Data Sources and Signals
 
-Delphi's Epidata endpoints include the following data sources.
+Delphi's V3 Epidata endpoints include the following API sources. In the Epidata API, a source (or endpoint) is Delphi's dataset identifier, which is distinct from the original data provider that supplies the underlying data. To find the corresponding V5 source for any migrated endpoint, see the [V5 Sources](v5_signals.md#v5-sources) table.
 Most of these sources are updated weekly.
 Unlike the [COVIDcast V4 endpoint](covidcast.md), the format of different Epidata endpoints varies.
 The API for retrieving data from these sources is described in the

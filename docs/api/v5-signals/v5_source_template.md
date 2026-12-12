@@ -70,8 +70,8 @@ nav_order: <integer>
 
 | Attribute | Description |
 | :--- | :--- |
-| `Source Name` | API source identifier (e.g. `nssp`, `vha_respiratory_cases`). |
-| `Data Source` | Link to the upstream provider or portal. |
+| `Source Name` | API source identifier (e.g. `nssp`, `vha_respiratory_cases`), distinct from the original data provider. |
+| `Original Data Provider` | Link to the upstream organization, agency, or portal that supplies the underlying data. |
 | `Geographic Levels` | Supported `geo_type` values, ordered by size from smallest to largest (e.g. `county`, `hrr`, `msa`, `state`, `hhs`, `census_division`, `census_region`, `nation`). |
 | `Temporal Granularity` | Frequency of the data, with the week-ending day for weekly sources. |
 | `Reporting Cadence` | How often Delphi updates the feed. |
@@ -138,7 +138,7 @@ For a migrated source, name the section `## Relationship to V4` if the predecess
 
 Include a 1-to-1 table mapping predecessor signals to V5 signals with columns `V4 Signal` (or `V3 Signal`), `V5 Signal`, and `Notes`. Document exact matches, discontinued signals, newly introduced signals, and signals consolidated into revision history.
 
-Follow the table with bullet points detailing what changed in V5 across the estimator, indicator set, geographies, and revision handling. Keep it to what changed; the query-level mechanics belong in the [V4 to V5 Migration Guide](../v5_migration.md). Omit this section entirely for sources with no predecessor.
+Follow the table with bullet points detailing what changed in V5 across the estimator, indicator set, geographies, and revision handling. Keep it to what changed; the query-level mechanics belong in the [Migration to V5 Guide](../v5_migration.md). Omit this section entirely for sources with no predecessor.
 
 ### 8. Schema
 
@@ -209,7 +209,7 @@ nav_order: 10
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `source_id` |
-| **Data Source** | [Provider](https://example.com) |
+| **Original Data Provider** | [Provider](https://example.com) |
 | **Geographic Levels** | `county`, `state`, `hhs`, `nation` |
 | **Temporal Granularity** | Weekly, week ending Saturday |
 | **Reporting Cadence** | Weekly |

@@ -11,7 +11,7 @@ nav_order: 5
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `vha_respiratory_cases`, `vha_respiratory_vaccinations` |
-| **Data Source** | [VHA Seasonal Disease Review](https://www.accesstocare.va.gov/Healthcare/SeasonalDiseaseReview) |
+| **Original Data Provider** | [VHA Seasonal Disease Review](https://www.accesstocare.va.gov/Healthcare/SeasonalDiseaseReview) |
 | **Geographic Levels** | `vha_catchment` (cases only), `state`, `msa` (cases only), `hhs`, `census_division`, `census_region`, `nation` |
 | **Temporal Granularity** | Daily, by reference date (season-to-date cumulative counts from Oct 1 to Sep 30) |
 | **Reporting Cadence** | Daily |

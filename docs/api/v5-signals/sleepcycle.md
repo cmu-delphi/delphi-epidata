@@ -12,7 +12,7 @@ nav_order: 10
 | Attribute                | Details                                                                                 |
 | :----------------------- | :-------------------------------------------------------------------------------------- |
 | **Source Name**          | `sleepcycle`                                                                            |
-| **Data Source**          | Nocturnal cough rates from the [Sleep Cycle](https://sleepcycle.com) sleep-tracking app |
+| **Original Data Provider**          | Nocturnal cough rates from the [Sleep Cycle](https://sleepcycle.com) sleep-tracking app |
 | **Geographic Levels**    | `county`, `hrr`, `msa`, `state`, `hhs`, `census_division`, `census_region`, `nation`    |
 | **Temporal Granularity** | Daily                                                                                   |
 | **Reporting Cadence**    | Daily                                                                                   |

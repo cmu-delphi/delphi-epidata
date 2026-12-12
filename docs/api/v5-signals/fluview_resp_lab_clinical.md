@@ -11,7 +11,7 @@ nav_order: 11
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `fluview_resp_lab_clinical` |
-| **Data Source** | [CDC FluView / Clinical Laboratories](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) |
+| **Original Data Provider** | [CDC FluView / Clinical Laboratories](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) |
 | **Geographic Levels** | `state`, `census_division`, `hhs`, `nation` |
 | **Temporal Granularity** | Week, ending Saturday |
 | **Reporting Cadence** | Weekly (Fridays) |

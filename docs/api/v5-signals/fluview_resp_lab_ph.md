@@ -11,7 +11,7 @@ nav_order: 12
 | Attribute | Details |
 | :--- | :--- |
 | **Source Name** | `fluview_resp_lab_ph` |
-| **Data Source** | [CDC FluView / Public Health Laboratories](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) |
+| **Original Data Provider** | [CDC FluView / Public Health Laboratories](https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html) |
 | **Geographic Levels** | `state`, `census_division`, `hhs`, `nation` |
 | **Temporal Granularity** | Weekly for `nation`, `hhs`, `census_division` (week ending Saturday). Seasonal for `state` (anchored to week 40) |
 | **Reporting Cadence** | Weekly (Fridays) |
