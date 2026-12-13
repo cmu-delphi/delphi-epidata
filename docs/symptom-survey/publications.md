@@ -26,6 +26,9 @@ Pandemic"](https://www.pnas.org/topic/548) in *PNAS*:
 
 Research publications using the survey data include:
 
+- C.M. Woika, J.C. Taube, V. Colizza, and S. Bansal (2026). [How information
+  source and scale shape pandemic behavior change](https://doi.org/10.1038/s44528-026-00052-z).
+  *Communications Health* 1, 49. 
 - M. Ellingwood, A. Reinhart, D. P. Do, and R. Mejia (2026). [Health concerns
   and government distrust: Variation in types of COVID-19 vaccine hesitancy by
   racial and ethnic group before and at universal vaccine eligibility in the
