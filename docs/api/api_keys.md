@@ -19,8 +19,7 @@ submitted anonymously, but a query for three signals on a period of four weeks
 across all counties requires an API key.
 
 An API key is a pseudonymous access token that grants privileged access to the
-Epidata API. You can request an API key by
-[registering with us](https://api.delphi.cmu.edu/epidata/admin/registration_form).
+Epidata API. You can request an API key by visiting our [Contact Us](https://delphi.cmu.edu/contact/) page.
 Privileges of registration may include:
 
 1. no rate limit
@@ -37,7 +36,7 @@ store the information you provide us at registration time, see our
 ## Usage
 
 If you choose to
-[register for an API key](https://api.delphi.cmu.edu/epidata/admin/registration_form),
+[register for an API key](),
 there are several ways to use your key to authenticate your requests:
 
 ### Using a client
