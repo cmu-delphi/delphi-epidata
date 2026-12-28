@@ -35,8 +35,8 @@ Geographic type and value
 Reference time
 : The date or period that a value describes (`reference_time` in V5;
   `time_value` or `epiweek` in the legacy API). In V5, weekly data is labeled by
-  a single date, usually the Saturday that ends the week; each source's page
-  says which.
+  a single date, usually the Saturday that marks the end of the epiweek; each
+  source's page provides details.
 
 Report time
 : When a value was published or received (`report_time` in V5; `issue` in the
