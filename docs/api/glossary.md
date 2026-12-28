@@ -5,19 +5,10 @@ nav_order: 3
 ---
 
 # Glossary
-{: .no_toc}
 
 Core terms used throughout this documentation. A more comprehensive
 [Epidata glossary](https://docs.google.com/document/d/17tJSp43lNZdZHCzza9_6ZT2gun0gJD_6zlgllmPTg-E/edit?usp=sharing)
 is maintained as a Google Doc; parts of it are still evolving.
-
-## Table of contents
-{: .no_toc .text-delta}
-
-1. TOC
-{:toc}
-
-## Data and API terms
 
 Source
 : A dataset from one provider, such as `nhsn` or `nssp`. Selected with the
@@ -72,32 +63,3 @@ Fill method
 : How missing values in smaller areas are handled when V5 aggregates them to a
   larger geography (`fill_method`). See
   [Imputation](v5_api_queries.md#imputation-fill-methods).
-
-## Epidemiological terms
-
-Incidence
-: The number of people who newly acquire a condition during a period, such as
-  new hospital admissions in a week.
-
-Prevalence
-: The number of people who have a condition at a point in time, such as
-  occupied hospital beds on a day.
-
-Case
-: An infection that has come to the attention of public health authorities. A
-  *confirmed* case is verified by a laboratory test; a *probable* or *suspected*
-  case is based on clinical criteria. Definitions vary by jurisdiction.
-
-Case ascertainment rate
-: The fraction of all infections that are documented as cases. It can vary
-  widely across time and place, for example with testing availability.
-
-Population rate
-: A count scaled to a standard population size, such as admissions per 100,000
-  people.
-
-Hospital admissions
-: An incidence measure: the number of people admitted to hospital with a
-  condition during a period. "Hospitalizations" is ambiguous (it can mean
-  admissions or occupied beds), though it usually means admissions; check each
-  source's page for its definition.
