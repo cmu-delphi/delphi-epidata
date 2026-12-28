@@ -1,13 +1,13 @@
 ---
-title: Delphi V5 Sources and Signals
-parent: Delphi V5 API
-nav_order: 3
+title: Sources and Signals
+parent: Epidata V5 API
+nav_order: 2
 has_children: true
 ---
 
-# Delphi V5 Sources and Signals
+# V5 Sources and Signals
 
-> **The legacy V4 API is being phased out.** See the [V4 to V5 Migration Guide](v5_migration.md) for guidance on migrating existing queries.
+> **The legacy V3 and V4 APIs have been retired in favor of V5.** See the [Migration Guide](v5_migration.md) for guidance on migrating existing queries.
 {: .warning }
 
 ## V5 Sources

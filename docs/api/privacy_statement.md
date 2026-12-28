@@ -1,19 +1,18 @@
 ---
 title: Privacy Statement
-parent: Epidata API Intro
-nav_order: 3
+parent: Introduction
+nav_order: 2
 ---
 
 # Privacy Statement
 
-Anyone may access the Epidata API anonymously without providing any personal data. For anyone looking for COVIDCast data licensing, please visit our [COVIDCast Data Licensing](covidcast_licensing.md).
+Anyone may access the Epidata API anonymously without providing any personal data.
 
 Some features of the API are only available by registering for an API key. We
 require an email address for all registrations so that we can contact you to
-resolve problems with excessive or abnormal usage patterns. Any additional
-personal information you provide to us at registration will be much appreciated,
-because it will help us understand what our data is used for and inform our
-plans and priorities, but is voluntary.
+resolve problems with excessive or abnormal usage patterns. Any other personal
+information you give us at registration is voluntary; it helps us understand how
+our data is used and informs our plans and priorities.
 
 You may also choose to share personal information with us to participate in user
 surveys.

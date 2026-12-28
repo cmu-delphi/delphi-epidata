@@ -1,7 +1,7 @@
 ---
 title: V5 Signal Documentation Standard
-parent: Delphi V5 Sources and Signals
-grand_parent: Delphi V5 API
+parent: Sources and Signals
+grand_parent: Epidata V5 API
 nav_exclude: true
 ---
 
@@ -62,8 +62,8 @@ Jekyll frontmatter, then the dataset title, then a table of core attributes.
 ```yaml
 ---
 title: Short Name (e.g. NSSP ED Visits, VHA Respiratory)
-parent: Delphi V5 Sources and Signals
-grand_parent: Delphi V5 API
+parent: Sources and Signals
+grand_parent: Epidata V5 API
 nav_order: <integer>
 ---
 ```
@@ -138,7 +138,7 @@ For a migrated source, name the section `## Relationship to V4` if the predecess
 
 Include a 1-to-1 table mapping predecessor signals to V5 signals with columns `V4 Signal` (or `V3 Signal`), `V5 Signal`, and `Notes`. Document exact matches, discontinued signals, newly introduced signals, and signals consolidated into revision history.
 
-Follow the table with bullet points detailing what changed in V5 across the estimator, indicator set, geographies, and revision handling. Keep it to what changed; the query-level mechanics belong in the [V4 to V5 Migration Guide](../v5_migration.md). Omit this section entirely for sources with no predecessor.
+Follow the table with bullet points detailing what changed in V5 across the estimator, indicator set, geographies, and revision handling. Keep it to what changed; the query-level mechanics belong in the [Migration Guide](../v5_migration.md). Omit this section entirely for sources with no predecessor.
 
 ### 8. Schema
 
@@ -198,8 +198,8 @@ Copy and adapt this when adding a new V5 source page.
 ````markdown
 ---
 title: SOURCE TITLE
-parent: Delphi V5 Sources and Signals
-grand_parent: Delphi V5 API
+parent: Sources and Signals
+grand_parent: Epidata V5 API
 nav_order: 10
 ---
 

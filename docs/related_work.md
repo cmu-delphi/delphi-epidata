@@ -1,7 +1,9 @@
 ---
 title: Motivating Works
-parent: Epidata API Intro
+parent: Introduction
 nav_order: 4
+# Kept in the repo for reference, but no longer published on the docs site.
+published: false
 ---
 
 # Motivating Works

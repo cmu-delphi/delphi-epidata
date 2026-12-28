@@ -1,6 +1,6 @@
 ---
 title: NaN Missing Codes
-parent: COVIDcast V4 Main endpoint
+parent: "Legacy: COVIDcast (V4)"
 nav_order: 7
 ---
 

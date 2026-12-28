@@ -1,7 +1,7 @@
 ---
 title: SOURCE NAME
 parent: Data Sources and Signals
-grand_parent: COVIDcast V4 Main endpoint
+grand_parent: "Legacy: COVIDcast (V4)"
 ---
 
 # SOURCE NAME

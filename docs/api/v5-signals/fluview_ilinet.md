@@ -1,7 +1,7 @@
 ---
 title: FluView ILINet Outpatient Illness
-parent: Delphi V5 Sources and Signals
-grand_parent: Delphi V5 API
+parent: Sources and Signals
+grand_parent: Epidata V5 API
 nav_order: 10
 ---
 

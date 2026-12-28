@@ -1,6 +1,6 @@
 ---
 title: API Keys
-parent: Epidata API Intro
+parent: Introduction
 nav_order: 1
 ---
 

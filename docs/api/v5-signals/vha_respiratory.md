@@ -1,7 +1,7 @@
 ---
 title: VHA Respiratory
-parent: Delphi V5 Sources and Signals
-grand_parent: Delphi V5 API
+parent: Sources and Signals
+grand_parent: Epidata V5 API
 nav_order: 5
 ---
 
@@ -32,7 +32,7 @@ nav_order: 5
 
 The Veterans Health Administration (VHA) biosurveillance system tracks seasonal respiratory disease lab-confirmed cases and vaccinations across VHA medical facilities. Data is reported through the VHA Access to Care portal for three key respiratory diseases: COVID-19, Influenza, and RSV.
 
-In the Delphi V5 API, this surveillance is published as two independent data sources:
+In the Epidata V5 API, this surveillance is published as two independent data sources:
 
 - **`vha_respiratory_cases`** contains daily catchment-level cumulative lab-confirmed case counts and derived 7-day average daily reported case rates.
 - **`vha_respiratory_vaccinations`** contains daily state-level cumulative doses administered and cumulative vaccination rates.

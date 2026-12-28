@@ -1,47 +1,72 @@
 ---
-title: Epidata API Intro
+title: Introduction
 has_children: true
 nav_order: 1
 ---
 
 # The Epidata API
 
-> **The legacy V4 API (including the COVIDcast endpoint and other `/epidata/` endpoint) is being phased out.** We recommend using the [Delphi V5 API](api/v5.md) for active and new projects. See the [V4 to V5 Migration Guide](api/v5_migration.md) for guidance on migrating existing queries.
+Delphi's Epidata API provides open access to epidemiological surveillance data
+for tracking infectious diseases, mostly in the United States. It is built and
+maintained by the [Delphi research group](https://delphi.cmu.edu/) at Carnegie
+Mellon University.
+
+> **The legacy API has been retired in favor of the [Epidata V5 API](api/v5.md).**
+> Use V5 for current data. The legacy endpoints remain available for historical
+> queries; the [Migration Guide](api/v5_migration.md) explains how to move existing code.
 {: .warning }
 
-Delphi's Epidata API provides real-time access to epidemiological surveillance data
-for tracking infectious diseases across the United States.
-It is built and maintained by the Carnegie Mellon University [Delphi research
-group](https://delphi.cmu.edu/). The Epidata API includes:
+## Where to start
 
-* The [Delphi V5 API](api/v5.md), serving real-time, high-resolution signals for public health surveillance.
-* The legacy V4 API, comprising the [COVIDcast V4 Main endpoint](api/covidcast.md) and [other historical disease endpoints](api/README.md) (e.g., FluView, Dengue).
+* **[Epidata V5 API](api/v5.md):** current surveillance data, such as hospital
+  admissions, emergency department visits, laboratory testing, and wastewater.
+* **[API clients](api/client_libraries.md):** the R package
+  [`epidatr`](https://cmu-delphi.github.io/epidatr/) and the Python package
+  [`epidatpy`](https://cmu-delphi.github.io/epidatpy/) both support V5.
+* **Legacy endpoints, for historical data:** the
+  [COVIDcast endpoint (V4)](api/covidcast.md) and the
+  [other endpoints (V3)](api/README.md), such as FluView and dengue.
 
-A [full-featured R client](api/client_libraries.md) is available for quick access to all data. While we continue developing a full-featured Python client, the [legacy Python client](api/client_libraries.md#python) remains available. The COVIDcast V4 Main endpoint can also be accessed with a [dedicated COVIDcast client](api/covidcast_clients.md).
+## Access and API keys
 
-Anyone may access the Epidata API anonymously without providing any personal
-data. Anonymous API access is currently rate-limited and restricted to public
-datasets with a maximum of two of the requested parameters having multiple
-selections (signals, dates, versions, regions, etc).
+Anyone may use the API anonymously, without providing personal data; anonymous
+use is rate-limited. To remove the limits,
+[register for a free API key](https://api.delphi.cmu.edu/epidata/admin/registration_form).
+If you use the API regularly, please consider a key even if you stay within the
+anonymous limits: it helps us understand how the data is used, which informs our
+research, data partnerships, and funding.
 
-To request access with no rate limit and unlimited multiple
-selections, you can [request a registered API key](https://api.delphi.cmu.edu/epidata/admin/registration_form).
-For policy and usage details, consult the [Epidata API keys documentation](api/api_keys.md).
+See [API Keys](api/api_keys.md) for how to use a key (the V5 API takes it as a
+`token` parameter or header; see
+[Querying the API](api/v5_api_queries.md#api-key--authentication)), and our
+[Privacy Statement](api/privacy_statement.md) for how we handle registration and
+usage data.
 
-If you regularly or frequently use our system, please consider using an API key
-even if your usage falls within the anonymous usage limits. API key usage helps
-us understand who and how others are using our Delphi Epidata API, which may in
-turn inform our future research, data partnerships, and funding.
+## Stay informed
 
-For more information about how we use the data you provide us through your
-registration and API request activity, see our
-[Privacy Statement](api/privacy_statement.md). At any time, you may submit a
-[Deletion Request](https://api.delphi.cmu.edu/epidata/admin/removal_request) to
-have us deactivate your key and destroy all information associating that key
-with your identity.
+Delphi runs a [mailing list](https://lists.andrew.cmu.edu/mailman/listinfo/delphi-covidcast-api)
+for API users, where we announce changes, data corrections, and new features. We
+encourage all users to subscribe.
 
-The Delphi group is extremely grateful to Pedrito Maynard-Zhang for all his
-help with the Epidata API [documentation](api/README.md).
+## Citing and licensing
 
-Developers interested in modifying or extending this project are directed to
-the [Epidata API Development Guide](epidata_development.md).
+If you use the API in your work, please cite it as:
+
+> David C. Farrow, Logan C. Brooks, Aaron Rumack, Ryan J. Tibshirani, and
+> Roni Rosenfeld (2015). _Delphi Epidata API_.
+> <https://github.com/cmu-delphi/delphi-epidata>
+
+Each data source keeps its original license, which is given on that source's
+documentation page. Data produced by Delphi is licensed
+[CC BY](https://creativecommons.org/licenses/by/4.0/) unless noted otherwise. See
+[Data Licensing](api/README.md#data-licensing) and
+[COVIDcast licensing](api/covidcast_licensing.md) for details.
+
+## Contributing
+
+This documentation and the legacy API server are
+[open source](https://github.com/cmu-delphi/delphi-epidata). To report a problem
+or suggest an improvement,
+[open an issue](https://github.com/cmu-delphi/delphi-epidata/issues/new).
+Developers who want to modify or extend the legacy API should see the
+[development guide](epidata_development.md).
